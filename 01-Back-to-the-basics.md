@@ -15,11 +15,11 @@ Optionally the consortium might wish to build a catalogue and curate the metadat
 
 ## Who might be involved?
 
-Researcher
-Consortium manager
-Consortium tech
-Local IT staff or technical experts
-Data manager / custodian
+- Researcher
+- Consortium manager
+- Consortium tech
+- Local IT staff or technical experts
+- Data manager / custodian
 
 
 ## What is it that is different about DataSHIELD and how does it work?
