@@ -22,7 +22,9 @@ Do they have the ability to assign a fully qualified domain name to their server
 
 ## Authentication
 
-Authentication - lots of options. 2FA. Centralised and so on
+Authentication - lots of options. 2FA. Centralised and so on.
+
+Passwords, access tokens, how not to upload to github
 
 ## Analysis server
 
