@@ -1,6 +1,6 @@
 In a consortium, most groups will set up their own infrastructure and this will require local technical expertise. There will also need to be a central person who has a technical understanding of how the infrastructure works to take responsibility of:
 
-*advising on an appropriate set up
+* advising on an appropriate set up
 * supporting each group in completing and maintaining their set up
 * running a central analysis server if required
 * hosting data on behalf of others who cannot set up their own infrastructure
