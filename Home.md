@@ -1,4 +1,4 @@
-If you have got this far, you want to do some federated analysis and take the analysis to the data. Like the idea of data staying where it is. But it is quite difficult to get started. The purpose of this wiki is to tell the parts of the story that aren't covered in other guides that focus on the details of one particular part of the infrastructure or process. Typically this will be the real world decisions that will need to be made.
+If you have got this far, you want to do some federated analysis and take the analysis to the data. Like the idea of data staying where it is. But it is quite difficult to get started. Perhaps the next level of detail is not clear, or how to get started. The purpose of this wiki is to tell the parts of the story that aren't covered in other guides that focus on the details of one particular part of the infrastructure or process. Typically this will be the real world decisions that will need to be made.
 
 This type of advice and guidance is needed, because despite all the information that has already been produced, we still see that more help is needed:
 
@@ -8,7 +8,7 @@ and
 
 ![image](https://user-images.githubusercontent.com/8521654/185403920-e8eb4744-0071-4bbf-b806-08e2591e1d85.png)
 
-
+Hopefully this wiki can be a signpost to other best practice, which is evolving all the time. At the moment it is not always possible to say that one particularly way of doing things is best, but hopefully we are moving in the right direction.
 
 What do you want to get from it? 
 How does it really work?
