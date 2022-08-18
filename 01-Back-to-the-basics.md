@@ -28,5 +28,10 @@ The key point is that DataSHIELD provides the bridge between the analyst and the
 
 It is important to stress that DataSHIELD functions are designed to enhance privacy, but don't guarantee privacy. A determined attacker can always exploit weaknesses. There is a balance between allowing data to be used for good and the amount of restrictions around its usage. We tend to hold the view that most researchers are not wilfully malicious and as such we aim for "reasonable" measures of restriction.
 
-DataSHIELD is different from Trusted Research Environments (TREs), which allow users to log in to an isolated platform to work on agreed data sets. Typically these are run by an institution, and when a user has logged in they have full access to a particular data set using any analysis tool. The user cannot remove results by email, FTP or cut and paste, but can take results out through an airlock where they are manually checked by a data custodian before being released.
+## What about these other platforms?
 
+DataSHIELD is different from Trusted Research Environments (TREs), which allow users to log in to an isolated platform to work on each agreed data set. Typically these are run by an institution, and when a user has logged in they have full access to a particular data set using any analysis tool. The user cannot remove results by email, FTP or cut and paste, but can take results out through an airlock where they are manually checked by a data custodian before being released. When an analysis uses different data sets held by different institutions, the user has to go through an approvals process for each TRE, run the analysis in the TRE and extract the results. They then have to combine results for an overall answer. There is no opportunity for analysing the data as if it were all pooled in a single location.
+
+Another class of systems allow the execution of pre-agreed analyses on each data set. These suffer from the problem that each party has to approve every analysis which can take time and effort. If a mistake is later found in the code, or the results prompt follow up question, the whole process starts again.
+
+Something about MHE or DP? Or accept that this is not covering these in detail - see forthcoming landscape review
