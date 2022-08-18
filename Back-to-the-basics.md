@@ -1,3 +1,5 @@
+## How do things start?
+
 A group of researchers with a shared research goal, data to address the research. Don't want to centrally deposit or email around an analysis plan. No TRE. This is not the only use case but the most common.
 
 They will need to agree to:
@@ -11,7 +13,7 @@ They will need to agree to:
 
 Optionally the consortium might wish to build a catalogue and curate the metadata describing their datasets.
 
-Who might be involved?
+## Who might be involved?
 
 Researcher
 Consortium manager
@@ -20,7 +22,7 @@ Local IT staff or technical experts
 Data manager / custodian
 
 
-What is it that is different about DataSHIELD and how does it work?
+## What is it that is different about DataSHIELD and how does it work?
 
 The key point is that DataSHIELD provides the bridge between the analyst and the data. The analyst is in one location and the data are held at other separate locations. At the analysts' location (often called "client side") the analyst can write commands in the DataSHIELD language, which is hosted in an R session local to the analyst. These DataSHIELD commands are passed to the servers at the data locations. At the data locations (often called "server side") the DataSHIELD commands are received from the analyst to run on the data that is available in a separate, isolated R session local to the data. The DataSHIELD commands contain built in safeguards that are designed to stop individual pieces of data being returned to the analyst. For example, a mean can only be calculated on more than 5 pieces of data to reduce the chances of a data item being revealed. Only commands that have been built into DataSHIELD and that have these safeguards can be run. Arbitrary R commands ("return row 6 of the data set) are simply not available. When the DataSHIELD command has been run at each location, the results are returned to the analyst (or an error message if something went wrong).
 
