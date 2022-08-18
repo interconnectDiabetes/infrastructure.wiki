@@ -1,3 +1,12 @@
+- stress importance of this - 
+
+servers up and down
+time to run functions (z scores)
+Disclosure control blocked some results (tables)
+Random time out errors
+
+
+
 - staging / production?
 - How do you manage updates? (not only the software stack but also dependencies or security ones) Manually or in an automated way?
 - How do you manage DataSHIELD package combinations? Do you use profiles?
