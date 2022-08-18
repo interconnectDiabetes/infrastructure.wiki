@@ -7,6 +7,10 @@ Windows is not generally supported by any of the platforms that can provide Data
 *TODO why is Docker good*
 Not using Docker makes it more challenging to have a working set up, and it can be harder to upgrade the R components.
 
+## Scaling, load balancing
+
+What data and what are you doing to it? See "resources"
+
 ## Location of infrastructure
 
 Generic VM infrastructure where there is more freedom, or if the server has to remain within the secure environment?
