@@ -11,3 +11,12 @@ Both of these should be resisted and instead a simpler data access agreement is 
 It seems this is more about setting up an project approvals process that passes both the idividual studies as well as the consortium's approval.
 
 Like this from Liesbeth https://drive.google.com/file/d/1mM76_UfjxpuVUif1SwXTaqjF3ay3Ouq3/view?usp=sharing
+
+***
+
+But also general data protection groups
+
+- Not clear exactly whom to contact
+- No clear standard operation procedures
+- Security standards and systems at UCPH
+- Fear of the unknown (and GDPR)
