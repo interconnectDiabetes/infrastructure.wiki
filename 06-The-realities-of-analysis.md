@@ -9,3 +9,15 @@ At what level of missing data do you exclude a variable from analysis? And how d
 What do you do if you need a new DataSHIELD function?
 
 How do you manage large numbers of models for research? (explanation: If you have 5 exposures, 4 outcomes and 5 different groups of confounding variables you will need to fit 5*4*5 = 100 models)
+
+Two-stage meta-analysis of IPD
+
+
+Pooled analysis of IPD
+
+
+Trusted Research Environment
+
+Federated analysis of IPD
+
+
