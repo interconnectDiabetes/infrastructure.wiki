@@ -52,3 +52,7 @@ DataSHIELD is different from Trusted Research Environments (TREs), which allow u
 Another class of systems allow the execution of pre-agreed analyses on each data set. These suffer from the problem that each party has to approve every analysis which can take time and effort. If a mistake is later found in the code, or the results prompt follow up question, the whole process starts again.
 
 Something about MHE or DP? Or accept that this is not covering these in detail - see forthcoming landscape review
+
+## What about other methods?
+
+![image](https://user-images.githubusercontent.com/8521654/185689557-60640dc5-283a-4176-ac2e-8ebbe61f92e5.png)
