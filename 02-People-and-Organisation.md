@@ -19,7 +19,7 @@ At the other extreme you may have people with some technical skills embedded in 
 
 There is often a combination of the two. Perhaps the a central IT group arrange for the server to be available and sort out the network access. Then someone in the research group actually installs the software and so on.
 
-## Things to consider
+### Things to consider
 
 1. What is their relationship to the research/data? Are they part of the research group or a central IT team who are generic to a large organisation? This will influence many things like their level of engagement and commitment, and also whether they just handle the basic install and maintenance or help with more detailed tasks like uploading the data and so on
 2. How is their time paid for?
@@ -31,7 +31,7 @@ There is often a combination of the two. Perhaps the a central IT group arrange 
 
 In some cases we have seen several groups trying to share an instance at one institution. At the moment the answer is that you have to have separate instances unless it is acceptable for the server admin to see all the data. Also different consortia have different requirements e.g. one does central harmonisation another it is done locally.
 
-# Consortium technical specialist
+## Consortium technical specialist
 
 here will also need to be a central person who has a technical understanding of how the infrastructure works to take responsibility of:
 
