@@ -8,6 +8,10 @@ The key point is that DataSHIELD provides the bridge between the analyst and the
 
 It is important to stress that DataSHIELD functions are designed to enhance privacy, but don't guarantee privacy. A determined attacker can always exploit weaknesses. There is a balance between allowing data to be used for good and the amount of restrictions around its usage. We tend to hold the view that most researchers are not wilfully malicious and as such we aim for "reasonable" measures of restriction.
 
+### What is DataSHIELD?
+
+This is a good question. Many would consider DataSHIELD to be a matching pair of R packages, one that the analyst users and the other that sits with the data. That is only part of the story, as DataSHIELD needs something to provide the R environment where the packages are installed, and to inject the data into that environment. Therefore another component is needed to play that part of data warehouse / R orchestrator, and there are several options available. We will discuss that later.
+
 ## How do projects using DataSHIELD start?
 
 The most common use case for using DataSHIELD is where a group of researchers have a shared research goal and have data to address the research. However, they don't want to centrally deposit the data or email around an analysis plan. Nor do they have existing Trusted Research Environments (TREs) to allow others to reach in and work with their data. This is not the only use case but the most frequent.
