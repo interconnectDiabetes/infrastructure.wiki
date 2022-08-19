@@ -55,4 +55,6 @@ Something about MHE or DP? Or accept that this is not covering these in detail -
 
 ## What about other methods?
 
+From here: https://docs.google.com/presentation/d/1mgf14W4Eo7OMIUvf21EowaI4OQ7o-G4b/edit#slide=id.p20
+
 ![image](https://user-images.githubusercontent.com/8521654/185689557-60640dc5-283a-4176-ac2e-8ebbe61f92e5.png)
