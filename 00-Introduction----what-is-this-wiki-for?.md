@@ -5,6 +5,8 @@ There is a lot of data out there. And there are a huge number of platforms and t
 <img src="https://user-images.githubusercontent.com/8521654/185584091-2f4b2e35-7837-414e-a9b5-65b3c0faaaba.png" width="30%" height="30%">
 </p>
 
+## Requests for help
+
 This type of advice and guidance is needed, because despite all the information that has already been produced, we still see that more help is needed. The [DataSHIELD forum](https://datashield.discourse.group/) is a good place for seeking help. This is an example post a short question is asked, but is hard to give a simple answer:
 
 ![image](https://user-images.githubusercontent.com/8521654/185403920-e8eb4744-0071-4bbf-b806-08e2591e1d85.png)
