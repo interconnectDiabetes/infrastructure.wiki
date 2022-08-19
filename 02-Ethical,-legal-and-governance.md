@@ -5,3 +5,7 @@ In case it isn't, the key point is that the various committees and panels that d
 Many of these groups will not grasp the concept of DataSHIELD and assume that the data is either being given away, and insist on a complex data transfer agreement, or think that it allows full access to the data like a TRE and insist on a rigorous on boarding process.
 
 Both of these should be resisted and instead a simpler data access agreement is needed.
+
+***
+
+It seems this is more about setting up an project approvals process that passes both the idividual studies as well as the consortium's approval.
