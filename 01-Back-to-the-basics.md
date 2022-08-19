@@ -1,36 +1,45 @@
-## How do things start?
-
-The most common use case for using DataSHIELD is where a group of researchers have a shared research goal and have data to address the research. However, they don't want to centrally deposit the data or email around an analysis plan. Nor do they have existing Trusted Research Environments (TREs) to allow others to reach in and work with their data. This is not the only use case but the most frequent.
-
-Assuming that they have sufficient funding to enable the work, they will need to:
-
-1. Get ethical and governance approval to use their data for the research
-2. Set up servers to run the software needed for DataSHIELD at each participating location
-3. Prepare and upload a data set to the server
-4. Harmonise the data so that it is consistent across data sets
-5. Provide a way for users to analyse data
-6. Keep everything up and running!
-
-Optionally the consortium might wish to build a catalogue and curate the metadata describing their datasets. This can be helpful (some would argue it is vital) for understanding what future research can be done and how data can be harmonised.
-
-## Who might be involved?
-
-- Researcher
-- Consortium manager
-- Consortium tech
-- Local IT staff or technical experts
-- Data manager / custodian
-
-
 ## What is it that is different about DataSHIELD and how does it work?
 
 The key point is that DataSHIELD provides the bridge between the analyst and the data. The analyst is in one location and the data are held at other separate locations. At the analysts' location (often called "client side") the analyst can write commands in the DataSHIELD language, which is hosted in an R session local to the analyst. These DataSHIELD commands are passed to the servers at the data locations. At the data locations (often called "server side") the DataSHIELD commands are received from the analyst to run on the data that is available in a separate, isolated R session local to the data. The DataSHIELD commands contain built in safeguards that are designed to stop individual pieces of data being returned to the analyst. For example, a mean can only be calculated on more than 5 pieces of data to reduce the chances of a data item being revealed. Only commands that have been built into DataSHIELD and that have these safeguards can be run. Arbitrary R commands ("return row 6 of the data set) are simply not available. When the DataSHIELD command has been run at each location, the results are returned to the analyst (or an error message if something went wrong).
 
 It is important to stress that DataSHIELD functions are designed to enhance privacy, but don't guarantee privacy. A determined attacker can always exploit weaknesses. There is a balance between allowing data to be used for good and the amount of restrictions around its usage. We tend to hold the view that most researchers are not wilfully malicious and as such we aim for "reasonable" measures of restriction.
 
+## How do projects using DataSHIELD start?
+
+The most common use case for using DataSHIELD is where a group of researchers have a shared research goal and have data to address the research. However, they don't want to centrally deposit the data or email around an analysis plan. Nor do they have existing Trusted Research Environments (TREs) to allow others to reach in and work with their data. This is not the only use case but the most frequent.
+
+Assuming that the consortium members have sufficient funding to enable the work, they will need to:
+
+1. Agree the overall research aims, the types analyses that will be carried out and the process for granting access to data for research
+1. Get ethical and governance approval to use their data for the research
+2. Set up servers to run the software needed for DataSHIELD at each participating location
+3. Prepare and upload a data set to the server, and keep the server up to date and running
+4. Harmonise the data so that it is consistent across data sets
+5. Provide a way for users to analyse data, resulting in a publication
+
+Each of these steps represent a large amount of work. Such is the initial activation cost, this approach is best suited to a group that intends to embark on a long term series of publications, as the subsequent analyses require less effort once the project is established.
+
+Optionally the consortium might wish to build a catalogue and curate the metadata describing their datasets. This can be helpful (some would argue it is vital) for understanding what future research can be done and how data can be harmonised.
+
+More details in https://doi.org/10.1017/S2040174422000460
+
+## Who might be involved?
+
+To get the project running requires a collaborative, interdisciplinary team of experts, orchestrated by a consortium manager:
+
+- Researchers (epidemiologists, clinicians, scientists etc.)
+- Developers / statisticians / data scientists
+- Consortium managers / coordinators
+- Consortium technical specialists
+- IT staff or technical experts local to each participating data provider (institution)
+- Data managers / custodians
+- Ethics and governance experts
+
+Some of these warrant further explanation and are covered in more detail in the People and Organisation section. Developers / statisticians / data scientists are required if new analysis functionality needs to be built into DataSHIELD. Recall that each command or function that can be run in DataSHIELD has to be explicitly enabled and adapted to reduce the possibility of data leakage. There is more detail on how new functionality is built later on. A consortium manage or coordinator is needed to assemble the team and make sure it works in a coherent way. If possible, they should also ensure sustainability of the arrangements because otherwise the high set up costs are wasted if the consortium fades away after the initial funding expires. The consortium technical specialists are needed to guide the IT staff and technical experts that set up the infrastructure to hold each data set. A large part of this guide is designed to help them....
+
 ## What about other platforms?
 
-DataSHIELD is different from Trusted Research Environments (TREs), which allow users to log in to an isolated platform to work on each agreed data set. Typically these are run by an institution, and when a user has logged in they have full access to a particular data set using any analysis tool. The user cannot remove results by email, FTP or cut and paste, but can take results out through an airlock where they are manually checked by a data custodian before being released. When an analysis uses different data sets held by different institutions, the user has to go through an approvals process for each TRE, run the analysis in the TRE and extract the results. They then have to combine results for an overall answer. There is no opportunity for analysing the data as if it were all pooled in a single location.
+DataSHIELD is different from Trusted Research Environments (TREs), which allow users to log in to an isolated platform to work on each agreed data set. Typically these are run by an institution, and when a user has logged in they have full access to a particular data set using any analysis tool. The user cannot remove results by email, FTP or cut and paste, but can take results out through an airlock where they are manually checked by a data custodian before being released. This manual checking process can be resource intensive (expensive) and subject to human error (data could be leaked). When an analysis uses different data sets held by different institutions, the user has to go through an approvals process for each TRE, run the analysis in the TRE and extract the results. They then have to combine results for an overall answer. There is no opportunity for analysing the data as if it were all pooled in a single location.
 
 Another class of systems allow the execution of pre-agreed analyses on each data set. These suffer from the problem that each party has to approve every analysis which can take time and effort. If a mistake is later found in the code, or the results prompt follow up question, the whole process starts again.
 
