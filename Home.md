@@ -21,15 +21,4 @@ Another example is this email received by someone who had experience using DataS
 ***
 ## Why a wiki and not a paper?
 
-Using a wiki as the format for this information was deliberate. While it might be more prestigious to write a peer reviewed paper, a wiki is a better medium to a signpost to other best practice, which is evolving all the time. At the moment it is not always possible to say that one particularly way of doing things is best, but hopefully we are moving in the right direction.
-
-What do you want to get from it? 
-How does it really work?
-5 big things to do. Convince ethics groups its ok. Set up infra. Upload data. Harmonise. Analyse. All the while keep it running.
-Optionally catalogue/curate.
-People don't understand how a DataSHIELD function works
-What are the required components
-
-How does a consortium arrange itself? Who is involved and what do they need to do?
-
-Where else is there help
+Using a wiki as the format for this information was deliberate. While it might be more prestigious to write a peer reviewed paper, a wiki is a better medium to a signpost to other best practice, which is evolving all the time. At the moment it is not always possible to say that one particularly way of doing things is best, but hopefully we are moving in the right direction. All we can do here is highlight the options available and the experiences we know about.
