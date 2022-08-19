@@ -2,6 +2,9 @@
 
 The key point is that DataSHIELD provides the bridge between the analyst and the data. The analyst is in one location and the data are held at other separate locations. At the analysts' location (often called "client side") the analyst can write commands in the DataSHIELD language, which is hosted in an R session local to the analyst. These DataSHIELD commands are passed to the servers at the data locations. At the data locations (often called "server side") the DataSHIELD commands are received from the analyst to run on the data that is available in a separate, isolated R session local to the data. The DataSHIELD commands contain built in safeguards that are designed to stop individual pieces of data being returned to the analyst and instead return useful summary information. For example, a mean can only be calculated on more than 5 pieces of data to reduce the chances of a data item being revealed. Only commands that have been built into DataSHIELD and that have these safeguards can be run. Arbitrary R commands ("return row 6 of the data set) are simply not available. When the DataSHIELD command has been run at each location, the results are returned to the analyst (or an error message if something went wrong).
 
+![image](https://user-images.githubusercontent.com/8521654/185620096-03ca974d-1e23-4e86-a2e6-40687a72593b.png)
+
+
 It is important to stress that DataSHIELD functions are designed to enhance privacy, but don't guarantee privacy. A determined attacker can always exploit weaknesses. There is a balance between allowing data to be used for good and the amount of restrictions around its usage. We tend to hold the view that most researchers are not wilfully malicious and as such we aim for "reasonable" measures of restriction.
 
 ## How do projects using DataSHIELD start?
