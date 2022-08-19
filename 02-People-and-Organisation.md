@@ -1,4 +1,4 @@
-## Who's involved?
+# Who's involved?
 
 In this section we will look at some of the roles needed to successfully get things running in more detail.
 
@@ -6,16 +6,20 @@ In this section we will look at some of the roles needed to successfully get thi
 
 In a consortium, most groups providing data will set up their own infrastructure and this will require local technical expertise. There can be a very wide range of skills and engagement of people based at each institution who will be setting up and maintaining the technical infrastructure. The different activities can also be split between individuals.
 
-
-For example, some groups will have a central IT group that is detached from the scientific research and data management teams. This is a more “corporate” approach, where the IT staff have little understanding of the research and may need to have a ticket opened to provide support. However, they can be familiar with providing services and support to others and have expertise in setting up systems.
-
 1. Identify / acquire a system to host the software and data. This could be on the group's own systems, within their wider institution or from a 3rd party (e.g. AWS)
 2. Install and configure the software (e.g. set up accounts)
 3. Sort out networking issues such as opening the firewall, setting up a Fully Qualified Domain Name (the "internet address") for the server, obtaining a security certificate (to confirm the "identity" of the server to people connecting)
-4. Maintain and update the software
+4. Maintain and update the software on the server
 
+### Examples of people filling this role
 
-At the other extreme you may have people with some technical skills embedded
+Some groups will have a central IT group that is detached from the scientific research and data management teams. This is a more “corporate” approach, where the IT staff have little understanding of the research and may need to have a ticket opened to provide support. However, they can be familiar with providing services and support to others and have expertise in setting up systems.
+
+At the other extreme you may have people with some technical skills embedded in the science/research team, or a data manager. They may not be experts in deploying and maintaining software, but they have a closer connection to the research and greater motivation to make sure that it can go ahead.
+
+There is often a combination of the two. Perhaps the a central IT group arrange for the server to be available and sort out the network access. Then someone in the research group actually installs the software and so on.
+
+## Things to consider
 
 1. What is their relationship to the research/data? Are they part of the research group or a central IT team who are generic to a large organisation? This will influence many things like their level of engagement and commitment, and also whether they just handle the basic install and maintenance or help with more detailed tasks like uploading the data and so on
 2. How is their time paid for?
@@ -27,7 +31,7 @@ At the other extreme you may have people with some technical skills embedded
 
 In some cases we have seen several groups trying to share an instance at one institution. At the moment the answer is that you have to have separate instances unless it is acceptable for the server admin to see all the data. Also different consortia have different requirements e.g. one does central harmonisation another it is done locally.
 
-## Consortium technical specialist
+# Consortium technical specialist
 
 here will also need to be a central person who has a technical understanding of how the infrastructure works to take responsibility of:
 
