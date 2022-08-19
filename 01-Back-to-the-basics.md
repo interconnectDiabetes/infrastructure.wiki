@@ -21,7 +21,7 @@ Assuming that the consortium members have sufficient funding to enable the work,
 4. Harmonise the data so that it is consistent across data sets
 5. Provide a way for users to analyse data, resulting in a publication
 
-Each of these steps represent a large amount of work. Such is the initial activation cost, this approach is best suited to a group that intends to embark on a long term series of publications, as the subsequent analyses require less effort once the project is established.
+Each of these steps represent a large amount of work. Such is the initial activation cost that this approach is best suited to a group that intends to embark on a long term series of publications, as the subsequent analyses require less effort once the project is established.
 
 Optionally the consortium might wish to build a catalogue and curate the metadata describing their datasets. This can be helpful (some would argue it is vital) for understanding what future research can be done and how data can be harmonised.
 
