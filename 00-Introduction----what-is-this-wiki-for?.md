@@ -1,6 +1,9 @@
 ## Why does this wiki exist?
 
 There is a lot of data out there. And there are a huge number of platforms and technologies that promise to overcome the conflicting goals of keeping that data "safe" while allowing it to be used by the wider world to do good things like cure diseases and improve lives. The safest data in the world is encrypted on a hard drive, coated in concrete and shipped to the moon, but it will be challenging to draw useful conclusions from it. At the opposite end, it would be extremely inappropriate to make everyone's health data available on Dropbox, but it would might reveal some useful results.  If you have come to this wiki, you are probably looking for more information about how DataSHIELD tries to address this challenge. You have heard that using DataSHIELD allows the analysis to come to the data, but it can be hard to know how this works in practice and how you might get started. There is good documentation and support for the details of various pieces of software and processes that are needed to use DataSHIELD. The purpose of this wiki is to tell the parts of the story that aren't elsewhere. This includes the real world decisions that will need to be made and the options that are available, and how to get started on using DataSHIELD for research.
+<p align="center">
+<img src="https://user-images.githubusercontent.com/8521654/185584091-2f4b2e35-7837-414e-a9b5-65b3c0faaaba.png" width="30%" height="30%">
+</p>
 
 This type of advice and guidance is needed, because despite all the information that has already been produced, we still see that more help is needed. The [DataSHIELD forum](https://datashield.discourse.group/) is a good place for seeking help. This is an example post a short question is asked, but is hard to give a simple answer:
 
