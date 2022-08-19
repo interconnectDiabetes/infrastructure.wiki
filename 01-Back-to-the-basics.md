@@ -1,17 +1,17 @@
 ## How do things start?
 
-A group of researchers with a shared research goal, data to address the research. Don't want to centrally deposit or email around an analysis plan. No TRE. This is not the only use case but the most common.
+The most common use case for using DataSHIELD is where a group of researchers have a shared research goal and have data to address the research. However, they don't want to centrally deposit the data or email around an analysis plan. Nor do they have existing Trusted Research Environments (TREs) to allow others to reach in and work with their data. This is not the only use case but the most frequent.
 
-They will need to agree to:
+Assuming that they have sufficient funding to enable the work, they will need to:
 
 1. Get ethical and governance approval to use their data for the research
-2. Set up a server to run the software needed for DataSHIELD
-3. Prepare and upload a data set
-4. Harmonise the data
-5. Give permission for users to analyse data
+2. Set up servers to run the software needed for DataSHIELD at each participating location
+3. Prepare and upload a data set to the server
+4. Harmonise the data so that it is consistent across data sets
+5. Provide a way for users to analyse data
 6. Keep everything up and running!
 
-Optionally the consortium might wish to build a catalogue and curate the metadata describing their datasets.
+Optionally the consortium might wish to build a catalogue and curate the metadata describing their datasets. This can be helpful (some would argue it is vital) for understanding what future research can be done and how data can be harmonised.
 
 ## Who might be involved?
 
