@@ -17,7 +17,7 @@ Some groups will have a central IT group that is detached from the scientific re
 
 At the other extreme you may have people with some technical skills embedded in the science/research team, or a data manager. They may not be experts in deploying and maintaining software, but they have a closer connection to the research and greater motivation to make sure that it can go ahead.
 
-There is often a combination of the two. Perhaps the a central IT group arrange for the server to be available and sort out the network access. Then someone in the research group actually installs the software and so on.
+There is often a combination of the two. Perhaps the a central IT group arrange for the server to be available and sort out the network access. Almost certainly someone at the institutional level will need to be involved for arranging connectivity to the outside world, setting up the "internet address" and sorting out an SSL certificate. Once these things are in place then someone in the research group can install the software and so on.
 
 ### Things to consider
 
