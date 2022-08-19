@@ -17,6 +17,19 @@ Like this from Liesbeth https://drive.google.com/file/d/1mM76_UfjxpuVUif1SwXTaqj
 But also general data protection groups
 
 - Not clear exactly whom to contact
+  - Due to GDPR (among other things), a great focus on data security at the UCPH
+  - Many guidelines, webpages etc. but none that apply to this type of project
+  - Set up a meeting with the UCPH data protection officer, head of information security and a high-ranking member of IT security
 - No clear standard operation procedures
+  - If you use software/infrastructure not approved by UCPH IT, you need to make an Information security risk assessment and have it approved by your institute (for us: Department of Public Health)
+  - As far as we know, our risk assessment is the second or third being made at UCPH
+  - You need the approved risk assessment to be allowed to get the UCPH firewall opened to the Central Analysis Server
+  - Do an information security risk assessment (with great help from the DataSHIELD and Molgenis team) and get it approved
 - Security standards and systems at UCPH
+  - Federated analysis? 
+  - No transfer of personal identifiable data?
+  - GDPR compliance?
+  - Explain, do presentations, do a UCPH-funded project focused on the ethico-legal implications of federated analysis using DataSHIELD in collaboration with a professor at the Faculty of Law who is also a member of the National Committee on Health Research Ethics
+
 - Fear of the unknown (and GDPR)
+  - 
