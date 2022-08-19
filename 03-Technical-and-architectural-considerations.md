@@ -28,6 +28,10 @@ What data and what are you doing to it? See "resources"
 
 Generic VM infrastructure where there is more freedom, or if the server has to remain within the secure environment?
 
+From https://docs.google.com/presentation/d/1mgf14W4Eo7OMIUvf21EowaI4OQ7o-G4b/edit#slide=id.ga5255e953b_1_7 Also hosting on behalf of others:
+![image](https://user-images.githubusercontent.com/8521654/185689813-a7febe47-4d49-4cde-858a-9d43b5ac0df3.png)
+
+
 ## Networking
 
 Networking - will they open the firewall to all or only a specific range? This will influence if you need a central analysis server or not.
