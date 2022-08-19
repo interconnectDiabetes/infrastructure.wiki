@@ -1,0 +1,7 @@
+This will be covered by the WP7 EUCAN-Connect deliverables.
+
+In case it isn't, the key point is that the various committees and panels that decide whether data can be used need to be convinced that the DataSHIELD approach is a reasonable balance of allowing data to be used for good purposes while providing reasonable safeguards against it being given away.
+
+Many of these groups will not grasp the concept of DataSHIELD and assume that the data is either being given away, and insist on a complex data transfer agreement, or think that it allows full access to the data like a TRE and insist on a rigorous on boarding process.
+
+Both of these should be resisted and instead a simpler data access agreement is needed.
