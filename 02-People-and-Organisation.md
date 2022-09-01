@@ -22,7 +22,7 @@ There is often a combination of the two. Perhaps the a central IT group arrange 
 ### Things to consider
 
 1. What is their relationship to the research/data? Are they part of the research group or a central IT team who are generic to a large organisation? This will influence many things like their level of engagement and commitment, and also whether they just handle the basic install and maintenance or help with more detailed tasks like uploading the data and so on
-2. How is their time paid for?
+2. How is their time paid for? If they are in a central IT team they may charge hours to the project which can limit the support they provide.
 3. Can support be offered by a team rather than a single person, in case they change roles?
 4. How easily can they be contacted and how do they respond? If there is a problem with a server it can delay research for many users.
 5. What are their skills in terms of operating systems, Docker, using command line etc
@@ -33,7 +33,7 @@ In some cases we have seen several groups trying to share an instance at one ins
 
 ## Consortium technical specialist
 
-here will also need to be a central person who has a technical understanding of how the infrastructure works to take responsibility of:
+There will also need to be a central person who has a technical understanding of how the infrastructure works to take responsibility of:
 
 * advising on an appropriate set up
 * supporting each group in completing and maintaining their set up
