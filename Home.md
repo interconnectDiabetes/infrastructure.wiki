@@ -1,4 +1,4 @@
-# Everything you need to know to start a consortium using DataSHIELD.
+# Everything you need to know to start a consortium that uses DataSHIELD.
 
 ## Why does this wiki exist?
 
