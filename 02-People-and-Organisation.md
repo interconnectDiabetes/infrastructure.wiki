@@ -11,15 +11,18 @@ In a consortium, most groups providing data will set up their own infrastructure
 3. Sort out networking issues such as opening the firewall, setting up a Fully Qualified Domain Name (the "internet address") for the server, obtaining a security certificate (to confirm the "identity" of the server to people connecting)
 4. Maintain and update the software on the server
 
-### Examples of people filling this role
+### Examples of how this role can be filled
 
-Some groups will have a central IT group that is detached from the scientific research and data management teams. This is a more “corporate” approach, where the IT staff have little understanding of the research and may need to have a ticket opened to provide support. However, they can be familiar with providing services and support to others and have expertise in setting up systems.
+Some groups will have a central IT group that is detached from the scientific research and data management teams. This is a more “corporate” approach, where the IT staff have little understanding of the research. This can sometime involve many different people who have a specialist role from many "products" across a institution, such as a systems architect, data security officer etc. It may be necessary to have a ticket opened to provide support, which is then charged for. An advantage is that these teams can be familiar with providing services and support to others, and have expertise in setting up systems. This can come at a cost, with researchers who need DataSHIELD facing large bills.
 
-**picture of large team lots of roles**
+![image](https://user-images.githubusercontent.com/8521654/188487752-ea9a3610-4ddc-4d1c-88d9-1e9a95f44bab.png)
 
-At the other extreme you may have people with some technical skills embedded in the science/research team, or a data manager. They may not be experts in deploying and maintaining software, but they have a closer connection to the research and greater motivation to make sure that it can go ahead.
+At the other extreme you may have people with some technical skills embedded in the science/research team, or a data manager. They may not be experts in deploying and maintaining software, but they have a closer connection to the research and greater motivation to make sure that it can go ahead. It might be easier to contact them without having to go through a support ticketing system. And finally the cost to the research team might be less.
 
-There is often a combination of the two. Perhaps the a central IT group arrange for the server to be available and sort out the network access. Almost certainly someone at the institutional level will need to be involved for arranging connectivity to the outside world, setting up the "internet address" and sorting out an SSL certificate. Once these things are in place then someone in the research group can install the software and so on.
+![image](https://user-images.githubusercontent.com/8521654/188489522-4247caef-ac95-47db-ad5b-5ed6e462a0ad.png)
+
+
+There is often a combination of the two. Perhaps the a central IT group arrange for the server to be available and sort out the network access. Almost certainly someone at the institutional level will need to be involved for arranging connectivity to the outside world, setting up the "internet address" and sorting out an SSL certificate. Once these things are in place then someone in the research group can install the software, configure it, manage updates and so on.
 
 ### Things to consider
 
@@ -37,10 +40,11 @@ In some cases we have seen several groups trying to share an instance at one ins
 
 There will also need to be a central person who has a technical understanding of how the infrastructure works to take responsibility of:
 
-* advising on an appropriate set up
+* advising on an appropriate set up for each of the participating groups
 * supporting each group in completing and maintaining their set up
 * running a central analysis server if required
 * hosting data on behalf of others who cannot set up their own infrastructure
+* providing "images" for consortia where multiple different DataSHIELD configurations are needed
 * using this wiki to help with some of these decisions...
 
 
