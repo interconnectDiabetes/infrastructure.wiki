@@ -7,7 +7,7 @@ In this section we will look at some of the technical considerations and the opt
 
 ## Operating systems and containerisation
 
-Windows is not generally supported by any of the platforms that can provide DataSHIELD functionality. Ubuntu or Redhat Linux are preferred. In the past, the different software components that are needed to run DataSHIELD had to be installed onto a server or virtual machine. For example, a database is needed to hold the data, so this would need to be installed, and then configured to work as required. Other libraries such as Java might need to be installed. This made it complex because there was scope for different versions of software and how they are set up. These variations could either be left for each group to resolve as best they can, or by providing very detailed documentation. This would require instructions like:
+Windows is not generally supported by any of the platforms that can provide DataSHIELD functionality. Ubuntu or Redhat Linux are preferred. In the past, the different software components that are needed to run DataSHIELD had to be installed onto a server or virtual machine. For example, a database is needed to hold the data, so this would need to be installed, and then configured to work as required. Other libraries such as Java might need to be installed. This made it complex because there was scope for different versions of software and how they are set up. These variations could either be left for each group to resolve as best they can, or by providing very detailed documentation. This requires instructions like:
 
 > Using apt, you can install Java 8 via the following sequence of commands:
 > ```
@@ -16,7 +16,7 @@ Windows is not generally supported by any of the platforms that can provide Data
 > sudo apt-get install oracle-java8-installer
 > ```
 
-To maintain this took a lot of effort and still left scope for errors in interpreting the many pages of instructions.
+To maintain takes a lot of effort and still leaves scope for errors in interpreting the many pages of instructions.
 
 An attempt to address this has been made through the use of *containerisation* technologies such as Docker and Kubernetes. These provide advantages although not all institutions are willing to use them. This reluctance can be due to a caution around adopting new ways of doing things or a lack or local expertise. 
 
@@ -25,11 +25,24 @@ Containers allow a developer to package up an application with all of the parts 
 
 Not using Docker makes it more challenging to have a working set up, and it can be harder to upgrade the R components.
 
-## Scaling, load balancing
+### What about ready made Virtual Machines?
 
-What data and what are you doing to it? See "resources"
+Providing a ready configured Virtual Machine is a more heavy weight approach (they can be large to move around) and does not help with upgrades. Either the maintainer has to upgrade the software from the command line (leaving scope for errors) or the whole VM needs to be replaced. Replacing the VM would require data and configurations to be ported across.
 
 ## Location of infrastructure
+
+There are options about where the hardware that hosts the stack supporting DataSHIELD is situated. The options are to use:
+
+* Local infrastructure, either within the department or at an institutional level, managed locally
+* Local infrastructure but managed by a 3rd party
+* Infrastructure at another (partner) institution either managed locally or by the hosting institution
+* 3rd party infrastructure (e.g. AWS) either managed locally or by the hosting institution
+
+To help choose an option, the following things 
+
+* Control of data
+* Skills and time required locally
+
 
 Generic VM infrastructure where there is more freedom, or if the server has to remain within the secure environment?
 
@@ -56,6 +69,10 @@ Central analysis server. pros and cons.
 ## Back up and restore
 
 no particular suggested solution
+
+## Scaling, load balancing
+
+What data and what are you doing to it? See "resources"
 
 # Opal
 The work on Opal has been led by Epigeny. An overview of Opal can be found here: https://opaldoc.obiba.org/en/latest/index.html
