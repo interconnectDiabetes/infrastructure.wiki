@@ -1,4 +1,9 @@
-In the same way that there can be a large variation in personnel, there can be a large difference in the hardware set ups available. Examples of things to consider:
+There are many different ways of setting up an infrastructure that supports DataSHIELD. This comes about for several reasons:
+
+* Institutions have their own technical policies and arrangements which influence and constrain what is possible
+* Consortia have different approaches to addressing technical considerations
+
+In this section we will look at some of the technical considerations and the options that are available for infrastructures supporting DataSHIELD.
 
 ## Operating systems and containerisation
 
