@@ -19,6 +19,9 @@ Another example is this email received by someone who had experience using DataS
 >*“I am contacting you because we are thinking of using DataSHIELD for an XXXXXX funded project on XXXXXXXX and XXXXXXX. We are looking for someone with  expertise in setting up the DataSHIELD with Opal who could give our IT team some advice. I spotted you as a contact for the XXXXXXXX platform and thought you might be able to direct me to someone with the technical expertise in setting things up. Also I would be interested in your experience with DataSHIELD and whether the effort involved in setting up is worthwhile for a smaller collaborative project as ours (we are a small consortium of about 5 case control studies). Any help or advice you can provide is highly welcome.”*
 
 ***
+## What is the main focus?
+The target of this wiki is to cover the technical issues, although there is inevitably some cross over into other areas. For example, some of the technical decisions influence the ethics and governance processes.
+
 ## Why a wiki and not a paper?
 
 Using a wiki as the format for this information was deliberate. While it might be more prestigious to write a peer reviewed paper, a wiki is a better medium to a signpost to other best practice, which is evolving all the time. At the moment it is not always possible to say that one particularly way of doing things is best, but hopefully we are moving in the right direction. All we can do here is highlight the options available and the experiences we know about.
