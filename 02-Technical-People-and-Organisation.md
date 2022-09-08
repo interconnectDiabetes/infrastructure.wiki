@@ -1,6 +1,6 @@
 # Who's involved?
 
-In this section we will look at some of the roles needed to successfully get things running in more detail.
+In this section we will look at some of the technical roles needed to successfully get things running in more detail.
 
 ## IT staff or technical experts local to each participating data provider (institution)
 
