@@ -55,8 +55,9 @@ The pros and cons of these methods are summarised below:
 
 Previously we described the "client side" as being a computer local to the analyst, where they write code that gets sent to the "server side" which are the computers where the data are held. The "client side" computer could be the analyst's own personal computer with the appropriate DataSHIELD R packages installed, but many consortia choose to provide analysts with a log on to a "client side" computer that is available to all consortium analysts - frequently referred to as the "central analysis server". There are two main reasons for doing this. Firstly, the analyst doesn't have to set up their own computer to run the client side DataSHIELD packages. The second reason relates to the fact that the "server side" computer hosting the data has to accept inbound connections from the "client side" computer requesting the analysis. If every user has their own personal "client side" computer, the data owner either has to manage a list of IP addresses to permit through the firewall (this will be difficult to maintain) or open the firewall to inbound connections from the internet. Some institutions, particularly if they are a hospital or located within a hospital, do not like open their firewalls to inbound connections from the internet as this presents a security risk. Having a single "client side" computer for all users that connects to the server holding their data is more attractive as the firewall can be opened to a single IP address and the security risk is much reduced.
 
+![image](https://user-images.githubusercontent.com/8521654/189704754-ea00b76b-5f6a-469f-bf26-23b0bcca5a42.png)
 
-Networking - will they open the firewall to all or only a specific range? This will influence if you need a central analysis server or not.
+
 Do they have the ability to assign a fully qualified domain name to their server and obtain an SSL certificate? This can be challenging for some institutions which means they end up using a self signed certificate (this is possibly OK if the firewall is not open to all).
 
 ## Authentication
