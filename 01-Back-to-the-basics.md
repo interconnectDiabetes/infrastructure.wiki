@@ -29,6 +29,7 @@ Each of these steps represent a large amount of work. Such is the initial activa
 
 Optionally the consortium might wish to build a catalogue and curate the metadata describing their datasets. This can be helpful (some would argue it is vital) for understanding what future research can be done and how data can be harmonised.
 
+
 In [this paper](https://doi.org/10.1017/S2040174422000460) by Fortier and colleagues, these issues are also discussed in some detail.
 
 ## Who might be involved?
