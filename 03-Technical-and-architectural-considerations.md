@@ -34,22 +34,22 @@ Providing a ready configured Virtual Machine is a more heavy weight approach (th
 There are options about where the hardware that hosts the stack supporting DataSHIELD is situated. The options are to use:
 
 * Local infrastructure, either within the department or at an institutional level, managed locally
-* Local infrastructure but managed by a 3rd party
-* Infrastructure at another (partner) institution either managed locally or by the hosting institution
-* 3rd party infrastructure (e.g. AWS) either managed locally or by the hosting institution
+* Local infrastructure but managed by a 3rd party (could be another consortium partner or independent)
+* Infrastructure at 3rd party, managed by the 3rd party (could be another consortium partner or independent)
 
-To help choose an option, the following things 
+Note that within these broad definitions there is scope for variation. For example, the local institution might decide to use AWS infrastructure which has benefits around costs and flexibility of capacity. This would have to be in line with the data's policy as it strictly is leaving the institution.
 
-* Control of data
-* Skills and time required locally
+The pros and cons of these methods are summarised below:
 
+  | Local | Local but managed remotely by an external IT support team | Completely remote, hosted by a third party
+-- | -- | -- | --
+**Control over own data** | 100%, protected by physical location | 100%, protected by contract* required with the external party for data handling | 100%, requires a contract* for data handling and extensive security requirements for data storage and more trust!
+**Involvement of own IT department and accompanying skills and time required** | 100%. All problems have to be solved locally. | 50-50. Local IT dept required for set-up but day-to-day management is outsourced to a third party. Need secure way for third party to access the system (e.g. VPN) | ~0% After initial involvement of local IT/legal department for determining the security aspects of the contract*
+**Capacity requirements in the IT infrastructure, eg for omics data** | 100%. All capacity requirements have to be met locally. | All capacity requirements still have to be met locally. | All capacity requirements are handled by the third party (and should be included in a contract)
+**Data transfer involved?** | No | No – but contract* required for data handling | Yes, with accompanying contracts*
+**How payments work** | Pay your IT department  yourself | Easier to pay an external party with grant applications? | Easier to pay an external party with grant applications?
 
-Generic VM infrastructure where there is more freedom, or if the server has to remain within the secure environment?
-
-From https://docs.google.com/presentation/d/1mgf14W4Eo7OMIUvf21EowaI4OQ7o-G4b/edit#slide=id.ga5255e953b_1_7 Also hosting on behalf of others:
-![image](https://user-images.githubusercontent.com/8521654/185689813-a7febe47-4d49-4cde-858a-9d43b5ac0df3.png)
-![image](https://user-images.githubusercontent.com/8521654/185696786-1aac2bb8-e1fa-439b-8b6b-fe08e7a804cc.png)
-
+* One of the advantages of the DataSHIELD approach is to reduce the need for data transfer/handling agreements, as these often take a long time to prepare. Although in these scenarios they are required, they are only needed between the institution providing the data and the institution providing the infrastructure. Once it is in place, any new group wanting to use the data via DataSHIELD will not need such an agreement and therefore overall the need for these agreements is significantly reduced.
 
 ## Networking
 
