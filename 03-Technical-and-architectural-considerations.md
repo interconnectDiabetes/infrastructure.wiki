@@ -61,11 +61,7 @@ Previously we described the "client side" as being a computer local to the analy
 
 ### SSL certificates
 
-When you connect securely to a website, the connection is encrypted using the site's SSL certificate. The certificate also verifies the site's identity. Without it, an intruder could place their computer between you and the website and pretend to be the website in order to steal your credentials. Therefore servers hosting DataSHIELD should also be used with an SSL certificate
-
-
-
-Do they have the ability to assign a fully qualified domain name to their server and obtain an SSL certificate? This can be challenging for some institutions which means they end up using a self signed certificate (this is possibly OK if the firewall is not open to all).
+When you connect securely to a website, the connection is encrypted using the site's SSL certificate. The certificate also verifies the site's identity. Without it, an intruder could place their computer between you and the website and pretend to be the website in order to steal your credentials. Therefore servers hosting DataSHIELD should also use an SSL certificate. This illustrates a scenario where a group looking to set up a server will need to liaise with their institutional level IT team, because using an SSL certificate requires you to have a correctly registered web address. This means your server must be found at something like "datashield.myuni.ac.uk" rather than an IP address like "187.234.123.11". Registering the web address will need the input of an institution level IT team.
 
 ## Authentication
 
