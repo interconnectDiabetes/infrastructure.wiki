@@ -22,7 +22,7 @@ At the other extreme you may have people with some technical skills embedded in 
 ![image](https://user-images.githubusercontent.com/8521654/188489522-4247caef-ac95-47db-ad5b-5ed6e462a0ad.png)
 
 
-There is often a combination of the two. Perhaps the a central IT group arrange for the server to be available and sort out the network access. Almost certainly someone at the institutional level will need to be involved for arranging connectivity to the outside world, setting up the "internet address" and sorting out an SSL certificate. Once these things are in place then someone in the research group can install the software, configure it, manage updates and so on.
+There is often a middle ground between these two extremes. For example, the a central IT group arrange for the server to be available and sort out the network access. Almost certainly someone at the institutional level will need to be involved for arranging connectivity to the outside world, setting up the "internet address" and sorting out an SSL certificate. Once these things are in place then someone in the research group can install the software, configure it, manage updates and so on.
 
 ### Things to consider
 
@@ -34,7 +34,7 @@ There is often a combination of the two. Perhaps the a central IT group arrange 
 6. Hospitals have much stricter requirements around security e.g. won’t be keen on opening a firewall.
 7. How will you communicate? Just via email or do you need something with more flexibility like Slack?
 
-In some cases we have seen several groups trying to share an instance at one institution. At the moment the answer is that you have to have separate instances unless it is acceptable for the server admin to see all the data. Also different consortia have different requirements e.g. one does central harmonisation another it is done locally.
+In some cases we have seen several groups trying to share a server at one institution. At the moment the answer is that you have to have separate servers unless it is acceptable for the server admin to see all the data for both groups. This is not always acceptable, as it means one group might be losing direct control of their data. Also different consortia have different requirements e.g. one does central harmonisation another it is done locally, so different set ups might be required.
 
 ## Consortium technical specialist
 
