@@ -16,21 +16,21 @@ This is a good question. Many would consider DataSHIELD to be a matching pair of
 
 The most common use case for using DataSHIELD is where a group of researchers have a shared research goal and have data to address the research. However, they don't want to centrally deposit the data or email around an analysis plan. Nor do they have existing Trusted Research Environments (TREs) to allow others to reach in and work with their data. This is not the only use case but the most frequent.
 
-Assuming that the consortium members have sufficient funding to enable the work, they will need to:
+This diagram, taken from [this paper](https://doi.org/10.1007/s10654-021-00733-9), summaries some of the steps in the process that were used in the LifeCycle project
+
+![image](https://user-images.githubusercontent.com/8521654/189653486-1869ba7d-a81f-4a09-93bf-65bc6f2034bb.png)
+
+Additional parts of the process are:
 
 1. Agree the overall research aims, the types analyses that will be carried out and the process for granting access to data for research
-1. Get ethical and governance approval to use their data for the research
-2. Set up servers to run the software needed for DataSHIELD at each participating location
-3. Prepare and upload a data set to the server, and keep the server up to date and running
-4. Harmonise the data so that it is consistent across data sets
-5. Provide a way for users to analyse data, resulting in a publication
+2. Get ethical and governance approval to use their data for the research
+3. Set up servers to run the software needed for DataSHIELD at each participating location (can happen in parallel with other tasks)
 
 Each of these steps represent a large amount of work. Such is the initial activation cost that this approach is best suited to a group that intends to embark on a long term series of publications, as the subsequent analyses require less effort once the project is established.
 
 Optionally the consortium might wish to build a catalogue and curate the metadata describing their datasets. This can be helpful (some would argue it is vital) for understanding what future research can be done and how data can be harmonised.
 
-
-In [this paper](https://doi.org/10.1017/S2040174422000460) by Fortier and colleagues, these issues are also discussed in some detail.
+In [this paper](https://doi.org/10.1017/S2040174422000460) by Fortier and colleagues, these issues are also discussed with a particular focus on the harmonisation of the data.
 
 ## Who might be involved?
 
