@@ -31,7 +31,7 @@ Providing a ready configured Virtual Machine is a more heavy weight approach (th
 
 ## Location of infrastructure
 
-There are options about where the hardware that hosts the stack supporting DataSHIELD is situated. The options are to use:
+There are options about where the hardware that hosts the stack supporting DataSHIELD is situated. In this section we will try to explain the options that are available:
 
 * Local infrastructure, either within the department or at an institutional level, managed locally
 * Local infrastructure but managed by a 3rd party (could be another consortium partner or independent)
@@ -53,6 +53,8 @@ The pros and cons of these methods are summarised below:
 
 ## Networking
 
+In this section we discuss the decisions that need to made around networking issues that consortia might encounter.
+
 ### Central analysis server
 
 Previously we described the "client side" as being a computer local to the analyst, where they write code that gets sent to the "server side" which are the computers where the data are held. The "client side" computer could be the analyst's own personal computer with the appropriate DataSHIELD R packages installed, but many consortia choose to provide analysts with a log on to a "client side" computer that is available to all consortium analysts - frequently referred to as the "central analysis server". There are two main reasons for doing this. Firstly, the analyst doesn't have to set up their own computer to run the client side DataSHIELD packages. The second reason relates to the fact that the "server side" computer hosting the data has to accept inbound connections from the "client side" computer requesting the analysis. If every user has their own personal "client side" computer, the data owner either has to manage a list of IP addresses to permit through the firewall (this will be difficult to maintain) or open the firewall to inbound connections from the internet. Some institutions, particularly if they are a hospital or located within a hospital, do not like open their firewalls to inbound connections from the internet as this presents a security risk. Having a single "client side" computer for all users that connects to the server holding their data is more attractive as the firewall can be opened to a single IP address and the security risk is much reduced. That said, it means that someone has to provide and maintain the central analysis server, which might not be possible long term. And some institutions may be confident in their security measures to open up to the internet, for example if they have a Universal Threat Management (UTM) system and an additional perimeter firewall.
@@ -65,12 +67,27 @@ When you connect securely to a website, the connection is encrypted using the si
 
 ## Authentication
 
+Traditionally a username and password have been used to allow a user to authenticate themselves for each system they access. More recent models aim to simplify this for the user and improve security for system owners. The downside of this is that these arrangements can be more challenging to understand and implement. In this section we explore some of the authentication options.
+
+### Central authentication
 In large consortia, a user could potentially end up with a lot of different usernames and passwords for each data source they wish to work with. This can be difficult to manage. Therefore it could be desirable to make use of a central authentication service. For Opal, another application called [Agate](https://agatedoc.obiba.org/en/latest/) is available that can provide this central authentication. 
 
-Authentication - lots of options. 2FA. Centralised and so on.
+**TO DO** point of confusion around Agate providing OAuth2/OpenID connect flow and Opal saying it can use Keycloak
 
-Passwords, access tokens, how not to upload to github
+In Opal, if an external identity provider is used, then personal access token must be used in scripts (such as those used for DataSHIELD)
 
+### Two factor authentication (2FA)
+
+Two factor authentication adds an additional layer of security by sending a code to user's device that they must enter in addition to their password. In Opal, is it only available if an external authentication provider is not used (but that provider may allow their own 2FA).
+
+Armadillo initially offered FusionAuth (in fact this is the only option?). Not sure what's available now.
+
+### Personal Access Tokens
+
+Opal offers the option to use Personal Access Tokens for users to authenticate. The advantages to this are:
+
+* it is easy to revoke them in case they are accidentally uploaded to Github.
+* the scope of the token can be limited (e.g. to a single data set) which limits what could be accessed should the token be lost
 
 ## Back up and restore
 
