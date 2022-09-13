@@ -65,6 +65,8 @@ When you connect securely to a website, the connection is encrypted using the si
 
 ## Authentication
 
+In large consortia, a user could potentially end up with a lot of different usernames and passwords for each data source they wish to work with. This can be difficult to manage. Therefore it could be desirable to make use of a central authentication service. For Opal, another application called [Agate](https://agatedoc.obiba.org/en/latest/) is available that can provide this central authentication. 
+
 Authentication - lots of options. 2FA. Centralised and so on.
 
 Passwords, access tokens, how not to upload to github
