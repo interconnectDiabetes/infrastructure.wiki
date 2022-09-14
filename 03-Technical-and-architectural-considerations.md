@@ -87,7 +87,7 @@ Armadillo initially offered FusionAuth (in fact this is the only option?). Not s
 Opal offers the option to use Personal Access Tokens for users to authenticate. The advantages to this are:
 
 * it is easy to revoke them in case they are accidentally uploaded to Github.
-* the scope of the token can be limited (e.g. to a single data set) which limits what could be accessed should the token be lost
+* the scope of the token can be limited (e.g. to a single data set) which limits what could be accessed should the token fall into the wrong hands
 
 ## Back up and restore
 
@@ -97,13 +97,15 @@ no particular suggested solution
 
 What data and what are you doing to it? See "resources"
 
-# Opal
-The work on Opal has been led by Epigeny. An overview of Opal can be found here: https://opaldoc.obiba.org/en/latest/index.html
+# Opal and the OBiBa suite
+Opal is the first system to be developed that supported DataSHIELD and as such it has a large number of users combined with many years of improvements. Opal allows users to upload a dataset to its database; or provide connections to separate databases or computing infrastructure. Access to these datasets and connections can be managed in Opal. To provide DataSHIELD functionality, Opal extracts data and places it in a DataSHIELD R session running on a Rock R server, managing incoming commands from the client side. Finally, Opal allows users to apply harmonisation code to raw data that is held in its database. All of this can be managed either through a web interface or via an API from R.
 
-Current implementation
+Opal can be deployed as a stand alone application on Linux based systems or can be run as a Docker container to simplify set up and maintenance.
 
-Opal is now integrated with the Rock R server which is a modern implementation of a R server with a REST API, built-in security, configurable user session management and the capability of scaling horizontally: Opal can connect with multiple R servers, grouped in a cluster. This allows to balance the load of the analysis between multiple computation nodes.
-Opal also supports multiple clusters of Rock R servers. This allows different R environments: different R versions and different R packages installed. This paradigm is known as Profiles and solves a challenge around users having different DataSHIELD package requirements and 
+There are many more complex features of Opal, which are not mentioned here to keep things simple. They mainly offer benefits in terms of integrating with other OBiBa products such as Mica to improve the cataloging and data curation experience. Opal is a good choice for consortia that prefer a web interface for managing their software, and who need some of the more complex cataloging features.
+
+A more detailed overview of Opal can be found here: https://opaldoc.obiba.org/en/latest/index.html
+
 
 # Coral
 
