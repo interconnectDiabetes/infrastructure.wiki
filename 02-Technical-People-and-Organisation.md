@@ -46,4 +46,5 @@ There will also need to be a central person who has a technical understanding of
 * providing "images" for consortia where multiple different DataSHIELD configurations are needed
 * using this wiki to help with some of these decisions...
 
-
+# How do you convince people that it is secure, OK for GDPR and so on?
+WP7????
