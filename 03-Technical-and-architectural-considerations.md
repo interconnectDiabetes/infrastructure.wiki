@@ -76,6 +76,8 @@ Traditionally a username and password have been used to allow a user to authenti
 ### Central authentication
 In large consortia, a user could potentially end up with a lot of different usernames and passwords for each data source they wish to work with. This can be difficult to manage. Therefore it could be desirable to make use of a central authentication service. For Opal, another application called [Agate](https://agatedoc.obiba.org/en/latest/) is available that can provide this central authentication. 
 
+![image](https://user-images.githubusercontent.com/8521654/193076838-22aa727d-6e17-46d7-aff9-cb1e2894fdba.png)
+
 **TO DO** point of confusion around Agate providing OAuth2/OpenID connect flow and Opal saying it can use Keycloak
 
 In Opal, if an external identity provider is used, then personal access token must be used in scripts (such as those used for DataSHIELD)
