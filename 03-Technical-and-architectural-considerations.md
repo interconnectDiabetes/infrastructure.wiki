@@ -67,7 +67,9 @@ That said, it means that someone has to provide and maintain the central analysi
 
 ### SSL certificates
 
-When you connect securely to a website, the connection is encrypted using the site's SSL certificate. The certificate also verifies the site's identity. Without it, an intruder could place their computer between you and the website and pretend to be the website in order to steal your credentials. Therefore servers hosting DataSHIELD should also use an SSL certificate. This illustrates a scenario where a group looking to set up a server will need to liaise with their institutional level IT team, because using an SSL certificate requires you to have a correctly registered web address. This means your server must be found at something like "datashield.myuni.ac.uk" rather than an IP address like "187.234.123.11". Registering the web address will need the input of an institution level IT team.
+When you connect securely to a website, the connection is encrypted using the site's SSL certificate. The certificate also verifies the site's identity. Without it, an intruder could place their computer between you and the website and pretend to be the website in order to steal your credentials. Therefore servers hosting DataSHIELD should also use an SSL certificate. This illustrates a scenario where a group looking to set up a server will need to liaise with their institutional level IT team, because using an SSL certificate requires you to have a correctly registered web address. This means your server must be found at something like "datashield.myuni.ac.uk" (a "fully qualified domain name") rather than an IP address like "187.234.123.11". Registering the web address will need the input of an institution level IT team. Additionally there may be a cost associated with the certificate. 
+
+It is worth noting that Coral allows a certificate to be generated automatically and for free using the **Let's Encrypt** service. The server will still need to be registered at a proper web address rather than an IP address. 
 
 ## Authentication
 
