@@ -29,7 +29,7 @@ Not using Docker makes it more challenging to have a working set up, and it can 
 
 Providing a ready configured Virtual Machine is a more heavy weight approach (they can be large to move around) and does not help with upgrades. Either the maintainer has to upgrade the software from the command line (leaving scope for errors) or the whole VM needs to be replaced. Replacing the VM would require data and configurations to be ported across.
 
-## Location of infrastructure
+## Physical location of infrastructure
 
 There are options about where the hardware that hosts the stack supporting DataSHIELD is situated. In this section we will try to explain the options that are available:
 
@@ -69,7 +69,7 @@ That said, it means that someone has to provide and maintain the central analysi
 
 When you connect securely to a website, the connection is encrypted using the site's SSL certificate. The certificate also verifies the site's identity. Without it, an intruder could place their computer between you and the website and pretend to be the website in order to steal your credentials. Therefore servers hosting DataSHIELD should also use an SSL certificate. This illustrates a scenario where a group looking to set up a server will need to liaise with their institutional level IT team, because using an SSL certificate requires you to have a correctly registered web address. This means your server must be found at something like "datashield.myuni.ac.uk" (a "fully qualified domain name") rather than an IP address like "187.234.123.11". Registering the web address will need the input of an institution level IT team. Additionally there may be a cost associated with the certificate. 
 
-It is worth noting that Coral allows a certificate to be generated automatically and for free using the **Let's Encrypt** service. The server will still need to be registered at a proper web address rather than an IP address. 
+It is worth noting that Coral allows a certificate to be generated automatically and for free using the **Let's Encrypt** service. The server will still need to be registered at a proper web address rather than an IP address, which may need work from institutional IT teams.
 
 ## Authentication
 
@@ -99,7 +99,7 @@ Opal offers the option to use Personal Access Tokens for users to authenticate. 
 
 ## Back up and restore
 
-no particular suggested solution
+To assist in a scenario where a server hosting data suffers a problem, it is recommended to back up the data. This platform specific
 
 ## Scaling, load balancing
 
