@@ -105,15 +105,6 @@ To assist in a scenario where a server hosting data suffers a problem, it is rec
 
 What data and what are you doing to it? See "resources"
 
-# Opal and the OBiBa suite
-Opal is the first system to be developed that supported DataSHIELD and as such it has a large number of users combined with many years of improvements. Opal allows users to upload a dataset to its database; or provide connections to separate databases or computing infrastructure. Access to these datasets and connections can be managed in Opal. To provide DataSHIELD functionality, Opal extracts data and places it in a DataSHIELD R session running on a Rock R server, managing incoming commands from the client side. Finally, Opal allows users to apply harmonisation code to raw data that is held in its database. All of this can be managed either through a web interface or via an API from R.
-
-Opal can be deployed as a stand alone application on Linux based systems or can be run as a Docker container to simplify set up and maintenance.
-
-There are many more complex features of Opal, which are not mentioned here to keep things simple. They mainly offer benefits in terms of integrating with other OBiBa products such as Mica to improve the cataloging and data curation experience. Opal is a good choice for consortia that prefer a web interface for managing their software, and who need some of the more complex cataloging features.
-
-A more detailed overview of Opal can be found here: https://opaldoc.obiba.org/en/latest/index.html
-
 
 # Coral
 
