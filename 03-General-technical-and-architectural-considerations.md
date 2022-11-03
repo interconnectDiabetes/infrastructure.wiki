@@ -76,7 +76,7 @@ It is worth noting that Coral allows a certificate to be generated automatically
 Traditionally a username and password have been used to allow a user to authenticate themselves for each system they access. More recent models aim to simplify this for the user and improve security for system owners. The downside of this is that these arrangements can be more challenging to understand and implement. In this section we explore some of the authentication options.
 
 ### Central authentication
-In large consortia, a user could potentially end up with a lot of different usernames and passwords for each data source they wish to work with. This can be difficult to manage. Therefore it could be desirable to make use of a central authentication service. For Opal, another application called [Agate](https://agatedoc.obiba.org/en/latest/) is available that can provide this central authentication. 
+In large consortia, a user could potentially end up with a lot of different usernames and passwords for each data source they wish to work with. This can be difficult to manage. Therefore it could be desirable to make use of a central authentication service. 
 
 ![image](https://user-images.githubusercontent.com/8521654/193076838-22aa727d-6e17-46d7-aff9-cb1e2894fdba.png)
 
