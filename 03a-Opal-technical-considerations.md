@@ -41,6 +41,8 @@ Different user registries
 Opal internal user registry + 2FA
 OpenID Connect provider, recommended for CAS
 
+For Opal, another application called [Agate](https://agatedoc.obiba.org/en/latest/) is available that can provide this central authentication.
+
 Preferred authentication method for DataSHIELD is the Personal Access Token
 
 Revocable
