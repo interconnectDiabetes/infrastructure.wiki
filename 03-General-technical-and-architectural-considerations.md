@@ -86,7 +86,7 @@ In large consortia, a user could potentially end up with a lot of different user
 
 Two factor authentication adds an additional layer of security by sending a code to user's device that they must enter in addition to their password.
 
-Armadillo initially offered FusionAuth (in fact this is the only option?). Not sure what's available now.
+
 
 ### Personal Access Tokens
 
