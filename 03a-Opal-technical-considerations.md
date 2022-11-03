@@ -36,15 +36,19 @@ Binary data management (images etc.) is better with the built-in MongoDB file st
 
 ## Authentication
 
-Different user registries
+###Different user registries
 
 Opal internal user registry + 2FA
 OpenID Connect provider, recommended for CAS
 
 For Opal, another application called [Agate](https://agatedoc.obiba.org/en/latest/) is available that can provide this central authentication.
+**TO DO** point of confusion around Agate providing OAuth2/OpenID connect flow and Opal saying it can use Keycloak
+###2FA
+In Opal, 2FA is only available if an external authentication provider is not used (but that provider may allow their own 2FA).
 
+###Personal Access Tokens
 Preferred authentication method for DataSHIELD is the Personal Access Token
-
+In Opal, if an external identity provider is used, then personal access token must be used in scripts (such as those used for DataSHIELD)
 Revocable
 Time limits, disabled when not used, end of life
 Authorizations scope, by project and services
