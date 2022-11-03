@@ -90,7 +90,7 @@ Two factor authentication adds an additional layer of security by sending a code
 
 ### Personal Access Tokens
 
-Opal offers the option to use Personal Access Tokens for users to authenticate. The advantages to this are:
+Personal Access Tokens can be used for users to authenticate. The advantages to this are:
 
 * it is easy to revoke them in case they are accidentally uploaded to Github.
 * the scope of the token can be limited (e.g. to a single data set) which limits what could be accessed should the token fall into the wrong hands
@@ -103,10 +103,6 @@ To assist in a scenario where a server hosting data suffers a problem, it is rec
 
 What data and what are you doing to it? See "resources"
 
-
-# Coral
-
-Coral provides Opal to host DataSHIELD and other OBiBa applications (for cataloguing) in a ready configured arrangement of Docker containers. This reduces the need for data owners to have detailed knowledge about Docker.
 
 
 
