@@ -80,13 +80,11 @@ In large consortia, a user could potentially end up with a lot of different user
 
 ![image](https://user-images.githubusercontent.com/8521654/193076838-22aa727d-6e17-46d7-aff9-cb1e2894fdba.png)
 
-**TO DO** point of confusion around Agate providing OAuth2/OpenID connect flow and Opal saying it can use Keycloak
 
-In Opal, if an external identity provider is used, then personal access token must be used in scripts (such as those used for DataSHIELD)
 
 ### Two factor authentication (2FA)
 
-Two factor authentication adds an additional layer of security by sending a code to user's device that they must enter in addition to their password. In Opal, is it only available if an external authentication provider is not used (but that provider may allow their own 2FA).
+Two factor authentication adds an additional layer of security by sending a code to user's device that they must enter in addition to their password.
 
 Armadillo initially offered FusionAuth (in fact this is the only option?). Not sure what's available now.
 
