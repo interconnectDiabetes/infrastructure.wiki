@@ -11,3 +11,5 @@ Architectural changes to allow the usage of profiles as described for Opal. This
 Development of data upload tools to check data sets against a defined data model and check each variable for quality and consistency ([dsUpload](https://lifecycle-project.github.io/ds-upload))
 Provide a variety of installation options: on a VM ([with Ansible](https://galaxy.ansible.com/molgenis/armadillo)) or Kubernetes cluster ([via Helm chart)](https://github.com/molgenis/molgenis-ops-helm/tree/master/charts/molgenis-armadillo)
 We implemented profiles within Armadillo in version 2.0 (https://github.com/molgenis/molgenis-service-armadillo/releases/tag/armadillo-service-2.0.0). This allows users to use different RServer deployments both with Kubernetes and VM-based deployments.
+
+Armadillo initially offered FusionAuth (in fact this is the only option?). Not sure what's available now.
