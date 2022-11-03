@@ -7,6 +7,18 @@ There are many more complex features of Opal, which are not mentioned here to ke
 
 A more detailed overview of Opal can be found here: https://opaldoc.obiba.org/en/latest/index.html
 
+## Deployment method
+
+There is no OBiBa preference regarding the different deployment methods
+
+System package (.deb, .rpm)
+Docker container
+
+Nevertheless, to avoid heterogeneity in a consortium and to facilitate support, Docker is probably the best choice
+
+Upgrade tasks are integrated to the Opal application
+
+
 ## Reverse Proxy
 
 Always access through a reverse proxy (Apache2 or Nginx)
