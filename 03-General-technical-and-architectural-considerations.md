@@ -22,8 +22,7 @@ An attempt to address this has been made through the use of *containerisation* t
 
 Containers allow a developer to package up an application with all of the parts it needs, such as libraries and other dependencies, and ship it all out as one package. Furthermore, the interaction and configuration between all the containers needed to run DataSHIELD can be specified in a machine readable file. As long as the host server is running a container platform like Docker or Kubernetes, they can reproduce a standard configuration.
 
-
-Not using Docker makes it more challenging to have a working set up, and it can be harder to upgrade the R components.
+Not using containerisation makes it more challenging to have a working set up. As a specific example, it can be harder to upgrade the R components when a new version of R is available as all the dependencies have to be reinstalled. With containerisation, the consortium technical lead can generate a new, working container, and distribute this to the participating groups so they don't have to replicate the work.
 
 ### What about ready made Virtual Machines?
 
