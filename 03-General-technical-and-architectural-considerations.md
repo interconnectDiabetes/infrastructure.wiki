@@ -103,6 +103,9 @@ To assist in a scenario where a server hosting data suffers a problem, it is rec
 
 What data and what are you doing to it? See "resources"
 
+## Monitoring
+At the moment only Coral offers monitoring. Opal is working on it.
+
 
 
 
